@@ -1,6 +1,6 @@
 /* ══════════════════════════════════════════════════
    BOAT SVG TEMPLATE
-   Edit once here — all boats (diagram, CTA) update.
+   Edit once here — all boats update.
    uid    : unique string suffix for <defs> IDs (must be unique per page)
    opts   : hullDark, paddleColor, paddleDelay, svgAttrs, extra
 ══════════════════════════════════════════════════ */
@@ -45,20 +45,3 @@ function makeBoatSVG(uid, opts) {
 /* ── Inject boats ───────────────────────────────── */
 // CTA boat (mitmachen) — paddle delay handled by CSS .boat-1 .paddle-anim selector
 document.querySelector('.boat-1').innerHTML = makeBoatSVG('h1');
-
-
-// Diagram boat (sport section) — floating ball prop, no annotations
-const annExtra = `
-  <circle cx="230" cy="0"  r="13"               fill="#000000"/>
-  <circle cx="230" cy="0"  r="12.9"             fill="#FFD600"/>
-  <ellipse cx="230" cy="0" rx="7.65" ry="13"    fill="#000000"/>
-  <ellipse cx="230" cy="0" rx="7.57" ry="12.9"  fill="#004bb5"/>
-  <ellipse cx="230" cy="0" rx="12.77" ry="10.79" fill="#000000"/>
-  <ellipse cx="230" cy="0" rx="12.69" ry="10.71" fill="#004bb5"/>
-  <ellipse cx="230" cy="0" rx="12.77" ry="3.83"  fill="#000000"/>
-  <ellipse cx="230" cy="0" rx="12.69" ry="3.75"  fill="#FFD600"/>
-  <ellipse cx="225" cy="-5" rx="4"   ry="3"       fill="rgba(255,255,255,0.45)"/>`;
-
-document.querySelector('.boat-label-wrap').insertAdjacentHTML('afterbegin', makeBoatSVG('ann', {
-  extra: annExtra
-}));

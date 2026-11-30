@@ -50,13 +50,6 @@
   100% { transform: translateX(234px); }
 }
 
-/* ── ANNOTATED BOAT (sport section diagram) ─────────── */
-.boat-label-wrap {
-  position: relative; display: inline-block;
-}
-.boat-label-wrap svg { max-width: 100%; filter: drop-shadow(0 12px 30px rgba(0,0,0,.2)); }
-.boat-label-wrap .paddle-anim { animation: none; }
-
 /* ── MOBILE: boat enters tip-first from left via overflow:hidden clip ────────
    Both start at -50% (fully off-screen even at 320px). No opacity fade-in
    needed for entry — overflow:hidden on #mitmachen + .cta-boats clips naturally.

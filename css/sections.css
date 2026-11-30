@@ -29,41 +29,45 @@ nav.scrolled {
 }
 .nav-burger span { width: 26px; height: 2px; background: white; display: block; }
 
-/* ── HERO ───────────────────────────────────────────── */
-/* The hero runs --hero-fade past the fold; that extra strip holds the
-   blur/fade into "Der Sport", so it is not visible on page load. */
-#hero {
-  --hero-fade: 90px;
-  height: calc(100vh + var(--hero-fade)); min-height: calc(600px + var(--hero-fade));
-  padding-bottom: var(--hero-fade);   /* keeps the title centred in the first screen */
-  background: var(--dark);
-  position: relative; overflow: hidden;
-  display: flex; align-items: center; justify-content: center;
+/* ── HERO + SPORT: shared sticky photo backdrop ─────── */
+/* .story-bg spans the whole hero + sport run; its frame sticks to the
+   viewport inside it, so the photo ends exactly where "Der Sport" ends. */
+.story { position: relative; background: var(--dark); }
+.story-bg { position: absolute; inset: 0; }
+.story-bg-frame {
+  position: sticky; top: 0;
+  height: 100vh; overflow: hidden;
 }
-
-/* Photo: Eric Jehart — dark overlay keeps the white hero text readable */
-.hero-photo {
+/* Photos: Eric Jehart — crossfade to the image of the active step */
+.story-img {
   position: absolute; inset: 0;
-  background:
-    linear-gradient(180deg, rgba(24,39,42,.55) 0%, rgba(24,39,42,.45) 50%, rgba(24,39,42,.7) 100%),
-    url('../assets/web/hero-background.jpg') 60% center / cover no-repeat;
+  background: center / cover no-repeat;
+  opacity: 0; transition: opacity .9s ease;
 }
-/* Soft hand-over into the petrol "Der Sport" section: the photo blurs and fades out */
-#hero::after {
-  content: ''; position: absolute; left: 0; right: 0; bottom: 0;
-  height: var(--hero-fade); pointer-events: none;
-  background: linear-gradient(180deg, transparent 0%, var(--petrol) 100%);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-  -webkit-mask-image: linear-gradient(180deg, transparent 0%, black 70%);
-          mask-image: linear-gradient(180deg, transparent 0%, black 70%);
+.story-img.active { opacity: 1; }
+.story-img-1 { background-image: url('../assets/web/hero-background.jpg'); background-position: 60% center; }
+.story-img-2 { background-image: url('../assets/web/scrolly-2.jpg');      background-position: 75% center; }
+.story-img-3 { background-image: url('../assets/web/scrolly-3.jpg');      background-position: 40% center; }
+.story-img-4 { background-image: url('../assets/web/scrolly-4.jpg');      background-position: 35% center; }
+.story-img-5 { background-image: url('../assets/web/scrolly-5.jpg');      background-position: 30% center; }
+/* dark overlay keeps the white text readable */
+.story-bg-frame::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(24,39,42,.55) 0%, rgba(24,39,42,.45) 50%, rgba(24,39,42,.7) 100%);
 }
 @media (max-width: 1000px) {
-  .hero-photo {
-    background-image:
-      linear-gradient(180deg, rgba(24,39,42,.55) 0%, rgba(24,39,42,.45) 50%, rgba(24,39,42,.7) 100%),
-      url('../assets/web/hero-background-small.jpg');
-  }
+  .story-img-1 { background-image: url('../assets/web/hero-background-small.jpg'); }
+  .story-img-2 { background-image: url('../assets/web/scrolly-2-small.jpg'); }
+  .story-img-3 { background-image: url('../assets/web/scrolly-3-small.jpg'); }
+  .story-img-4 { background-image: url('../assets/web/scrolly-4-small.jpg'); }
+  .story-img-5 { background-image: url('../assets/web/scrolly-5-small.jpg'); }
+}
+
+/* ── HERO ───────────────────────────────────────────── */
+#hero {
+  height: 100vh; min-height: 600px;
+  position: relative; z-index: 1; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
 }
 
 .hero-bg-text {
@@ -97,91 +101,33 @@ nav.scrolled {
   opacity: .55;
 }
 
-#hero .hero-bg-text { top: calc(50% - var(--hero-fade) / 2); }
-
 /* ── SPORT SECTION ──────────────────────────────────── */
-#sport { background: var(--petrol); }
+#sport { position: relative; z-index: 1; }
 
-#sport .sticky-panel .boat-label-wrap { width: 100%; }
-#sport .boat-label-wrap svg {
-  max-width: 420px; width: 100%;
-  filter: drop-shadow(0 10px 40px rgba(0,0,0,.7));
-}
-
-/* ── SPORT SECTION: two-state visual stack ──────────── */
-.sport-vis-stack {
-  position: relative;
-  width: 100%;
-  max-width: 460px;
-  min-height: 290px;
-}
-.sport-vis {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  opacity: 0;
-  transition: opacity .7s ease;
-  pointer-events: none;
-}
-.sport-vis.active {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-
-/* Field border draws in when field view first activates */
-.sf-border {
-  stroke-dasharray: 1700;
-  stroke-dashoffset: 1700;
-  transition: stroke-dashoffset 1.4s ease .1s;
-}
-.sport-vis-field.active .sf-border { stroke-dashoffset: 0; }
-
-.scrolly-outer {
-  display: grid; grid-template-columns: 1fr 1fr;
+.steps-col {
   max-width: 1200px; margin: 0 auto;
+  padding: 25vh 2rem 40vh;
 }
 
-.sticky-panel {
-  position: sticky; top: 0; height: 100vh;
-  display: flex; flex-direction: column;
-  align-items: center; justify-content: center;
-  padding: 2rem;
-}
-
-#polo-field-svg {
-  display: block;
-  max-width: 420px; width: 100%;
-  margin: 0 auto;
-  filter: drop-shadow(0 10px 40px rgba(0,0,0,.7));
-}
-
-.field-el {
-  transition: opacity .6s ease, transform .6s ease;
-}
-.field-hidden { opacity: 0; }
-.field-hidden.player-dot { transform: scale(0); }
-
-/* scrollytelling ball enter animation */
-.field-hidden.field-ball { transform: scale(0); }
-.field-ball { transition: transform .6s ease, opacity .6s ease; }
-
-.steps-col { padding: 15vh 3rem 20vh; }
-
+/* Text cards float over the photo, one per screen */
 .sport-step {
-  min-height: 65vh; display: flex; flex-direction: column;
-  justify-content: center; opacity: .25;
-  transition: opacity .4s;
-  border-left: 2px solid rgba(255,255,255,.08);
-  padding: 3rem 0 3rem 2.5rem;
-  margin-bottom: 2rem;
+  max-width: 520px;
+  padding: 2.5rem 2.5rem 2.5rem 2.2rem;
+  margin-bottom: 70vh;
+  background: rgba(24,39,42,.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-left: 3px solid var(--accent);
+  opacity: .35; transition: opacity .5s;
 }
-.sport-step.active { opacity: 1; border-left-color: white; }
+.sport-step:last-child { margin-bottom: 0; }
+.sport-step--right {
+  margin-left: auto;
+  padding: 2.5rem 2.2rem 2.5rem 2.5rem;
+  border-left: 0; border-right: 3px solid var(--accent);
+}
+.sport-step.active { opacity: 1; }
 
-.step-num { display: none; }
 .sport-step .section-label { display: none; }
 .step-title {
   font-family: 'Oswald', sans-serif; font-size: 1.9rem;
@@ -189,7 +135,7 @@ nav.scrolled {
 }
 .step-body {
   font-size: 1.05rem; line-height: 1.75;
-  color: white; max-width: 420px;
+  color: white;
 }
 
 /* ── TRAINING SECTION ───────────────────────────────── */
@@ -329,22 +275,10 @@ footer p.footer-legal { margin-top: .8rem; font-size: .75rem; color: rgba(255,25
 
   .training-layout { grid-template-columns: 1fr; gap: 2.5rem; }
 
-  /* Scrollytelling: visualization sticks at top while steps scroll beneath */
-  .scrolly-outer   { display: flex; flex-direction: column; max-width: 100%; margin: 0; }
-  .sticky-col      {
-    order: -1;
-    position: sticky;
-    top: var(--nav-h);
-    height: 42vh;
-    min-height: 220px;
-    background: var(--petrol);
-    z-index: 5;
-  }
-  .sticky-panel    { position: relative; height: 100%; padding: 1rem 1.5rem 0.5rem; }
-  .sport-vis-stack { min-height: unset; height: 100%; }
-  #polo-field-svg  { max-width: 100%; width: 100%; }
-  .steps-col       { padding: 2rem 1.5rem 15vh; }
-  .sport-step      { min-height: 60vh; padding: 2rem 0 2rem 1.5rem; }
+  .steps-col  { padding: 20vh 1.25rem 35vh; }
+  .sport-step,
+  .sport-step--right { padding: 1.8rem 1.5rem; margin-bottom: 60vh; }
+  .step-title { font-size: 1.6rem; }
 
   #training { padding: 5rem 1.5rem; }
 }
@@ -352,7 +286,6 @@ footer p.footer-legal { margin-top: .8rem; font-size: .75rem; color: rgba(255,25
 @media (max-width: 600px) {
   #hero .hero-title { font-size: 2.8rem; }
   .vorstand-grid { grid-template-columns: 1fr; }
-  .sticky-col    { height: 38vh; min-height: 200px; }
   #training      { padding: 4rem 1.25rem; }
 }
 
