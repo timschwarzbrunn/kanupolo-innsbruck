@@ -1,21 +1,19 @@
 /* ── RESET & BASE ──────────────────────────────────── */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: var(--nav-h); }
-body { font-family: 'Open Sans', system-ui, sans-serif; color: #2b2d42; overflow-x: hidden; }
+body { font-family: 'Open Sans', system-ui, sans-serif; color: var(--ink); overflow-x: hidden; }
 
 :root {
-  /* general */
-  --red:        #d81a32;   /* primary accent / CTA (≥4.5:1 with white) */
-  --red-dark:   #d90429;   /* hover / dark states   */
-  --red-light:  #e95555;   /* lighter warm red      */
-  --white:      #edf2f4;   /* section backgrounds   */
-  --dark:       #2b2d42;   /* cards / nav / footer  */
-  /* blue palette — water */
-  --water:      #003a70;   /* hero deep             */
-  --water-mid:  #1965a0;   /* hero mid              */
-  --water-surf: #2d82bd;   /* hero surface          */
-  /* neutral accent */
-  --gold:       #8d99ae;   /* secondary / mid tone  */
+  /* palette — matches the Vereins-App (app.kanupolo-innsbruck.at) */
+  --petrol:       #205c5d;   /* primary / CTA (≥4.5:1 with white) */
+  --petrol-dark:  #194b4c;   /* hover / deep states   */
+  --accent:       #f4a340;   /* highlights — only on dark backgrounds or with --ink text */
+  --mist:         #cfdbd9;   /* light tint on dark    */
+  --offwhite:     #f2f1ed;   /* section backgrounds   */
+  --ink:          #18272a;   /* body text             */
+  --muted:        #4d5f61;   /* secondary text        */
+  --border:       #d9e2e0;   /* hairlines             */
+  --dark:         #2b2d42;   /* nav / footer          */
   /* layout */
   --nav-h:      80px;      /* height of the fixed nav */
 }
@@ -50,11 +48,11 @@ h1, h2, h3, h4 { font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif; }
   display: inline-block;
   font-family: 'Oswald', sans-serif;
   font-size: .78rem; letter-spacing: 4px;
-  text-transform: uppercase; color: var(--red);
+  text-transform: uppercase; color: var(--petrol);
   margin-bottom: .8rem;
 }
 .section-title { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 700; line-height: 1.1; }
 .section-divider {
-  width: 48px; height: 4px; background: var(--red); margin: 1.2rem 0 2rem;
+  width: 48px; height: 4px; background: var(--accent); margin: 1.2rem 0 2rem;
 }
-.section-intro { max-width: 720px; font-size: 1.05rem; line-height: 1.7; color: #555; margin-bottom: 2.5rem; }
+.section-intro { max-width: 720px; font-size: 1.05rem; line-height: 1.7; color: var(--muted); margin-bottom: 2.5rem; }
