@@ -37,28 +37,19 @@ nav.scrolled {
   display: flex; align-items: center; justify-content: center;
 }
 
-.water-bg {
+/* Photo: Eric Jehart — dark overlay keeps the white hero text readable */
+.hero-photo {
   position: absolute; inset: 0;
-  background: linear-gradient(175deg, #0f558f 0%, #1965a0 35%, #2476b1 65%, #2d82bd 100%);
+  background:
+    linear-gradient(180deg, rgba(0,20,40,.55) 0%, rgba(0,20,40,.45) 50%, rgba(0,20,40,.7) 100%),
+    url('../assets/web/hero-background.jpg') 60% center / cover no-repeat;
 }
-
-.water-lines {
-  position: absolute; inset: 0; overflow: hidden; pointer-events: none;
-}
-.water-line {
-  position: absolute; left: 0; right: 0; height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,.06), rgba(255,255,255,.12), rgba(255,255,255,.06), transparent);
-  animation: waterLineDrift 6s ease-in-out infinite;
-}
-.water-line:nth-child(1)  { top: 15%; animation-delay:  0s;   animation-duration: 7s; }
-.water-line:nth-child(2)  { top: 28%; animation-delay:  1.2s; animation-duration: 9s; }
-.water-line:nth-child(3)  { top: 42%; animation-delay:  0.5s; animation-duration: 6s; }
-.water-line:nth-child(4)  { top: 58%; animation-delay:  2.1s; animation-duration: 8s; }
-.water-line:nth-child(5)  { top: 71%; animation-delay:  0.9s; animation-duration: 7s; }
-.water-line:nth-child(6)  { top: 85%; animation-delay:  1.7s; animation-duration: 10s; }
-@keyframes waterLineDrift {
-  0%,100% { opacity: .4; transform: scaleX(.8) translateX(-3%); }
-  50%      { opacity: 1;  transform: scaleX(1)  translateX(3%); }
+@media (max-width: 1000px) {
+  .hero-photo {
+    background-image:
+      linear-gradient(180deg, rgba(0,20,40,.55) 0%, rgba(0,20,40,.45) 50%, rgba(0,20,40,.7) 100%),
+      url('../assets/web/hero-background-small.jpg');
+  }
 }
 
 .hero-bg-text {
@@ -358,7 +349,6 @@ footer p.footer-legal { margin-top: .8rem; font-size: .75rem; color: rgba(255,25
   .vorstand-grid { grid-template-columns: 1fr; }
   .sticky-col    { height: 38vh; min-height: 200px; }
   #training      { padding: 4rem 1.25rem; }
-  .hero-boat-2, .hero-boat-3, .hero-ball-2, .hero-ball-3 { display: none; }
 }
 
 /* ── LEGAL PAGES (Impressum / Datenschutz) ──────────── */

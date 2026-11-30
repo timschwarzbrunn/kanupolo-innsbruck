@@ -1,6 +1,6 @@
 /* ══════════════════════════════════════════════════
    BOAT SVG TEMPLATE
-   Edit once here — all boats (hero, diagram, CTA) update.
+   Edit once here — all boats (diagram, CTA) update.
    uid    : unique string suffix for <defs> IDs (must be unique per page)
    opts   : hullDark, paddleColor, paddleDelay, svgAttrs, extra
 ══════════════════════════════════════════════════ */
@@ -43,10 +43,8 @@ function makeBoatSVG(uid, opts) {
 }
 
 /* ── Inject boats ───────────────────────────────── */
-// Hero boats — paddle delays handled by CSS .boat-N .paddle-anim selectors
+// CTA boat (mitmachen) — paddle delay handled by CSS .boat-1 .paddle-anim selector
 document.querySelector('.boat-1').innerHTML = makeBoatSVG('h1');
-document.querySelector('.boat-2').innerHTML = makeBoatSVG('h2');
-document.querySelector('.boat-3').innerHTML = makeBoatSVG('h3');
 
 
 // Diagram boat (sport section) — floating ball prop, no annotations
@@ -64,9 +62,3 @@ const annExtra = `
 document.querySelector('.boat-label-wrap').insertAdjacentHTML('afterbegin', makeBoatSVG('ann', {
   extra: annExtra
 }));
-
-// CTA boats — lighter hull, explicit paddle delays (no CSS selector for these)
-const ctaBoats = document.querySelectorAll('.cta-boat-wrap');
-ctaBoats[0].innerHTML = makeBoatSVG('c1', {
-  paddleDelay: '.6s',  svgAttrs: 'width="120" opacity=".35"'
-});

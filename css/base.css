@@ -41,7 +41,7 @@ h1, h2, h3, h4 { font-family: 'Oswald', 'Arial Narrow', Arial, sans-serif; }
     transition: none !important;
   }
   .js .reveal { opacity: 1; transform: none; }
-  .hero-boats, .hero-ball, .cta-boats { display: none; }
+  .cta-boats, .cta-ball { display: none; }
 }
 
 /* ── SECTION SHARED ─────────────────────────────────── */

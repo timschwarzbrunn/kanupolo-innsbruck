@@ -56,6 +56,8 @@
   }
   </script>
   <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" as="image" href="assets/web/hero-background.jpg" media="(min-width: 1001px)">
+  <link rel="preload" as="image" href="assets/web/hero-background-small.jpg" media="(max-width: 1000px)">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/boats.css">
@@ -85,59 +87,7 @@
      HERO
 ══════════════════════════════════════════════════ -->
 <section id="hero">
-  <div class="water-bg"></div>
-  <div class="water-lines">
-    <div class="water-line"></div>
-    <div class="water-line"></div>
-    <div class="water-line"></div>
-    <div class="water-line"></div>
-    <div class="water-line"></div>
-    <div class="water-line"></div>
-  </div>
-
-  <!-- Animated boats — SVG injected by makeBoatSVG() in the script below -->
-  <div class="hero-boats">
-    <div class="hero-boat hero-boat-1 boat-1"></div>
-    <div class="hero-boat hero-boat-2 boat-2"></div>
-    <div class="hero-boat hero-boat-3 boat-3"></div>
-  </div><!-- /hero-boats -->
-
-  <div class="hero-ball">
-    <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="18" cy="18" r="17" fill="#000000"/>
-      <circle cx="18" cy="18" r="16.9" fill="#FFD600"/>
-      <ellipse cx="18" cy="18" rx="10" ry="17" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="9.9" ry="16.9" fill="#004bb5"/>
-      <ellipse cx="18" cy="18" rx="16.7" ry="14.1" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="16.6" ry="14" fill="#004bb5"/>
-      <ellipse cx="18" cy="18" rx="16.7" ry="5" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="16.6" ry="4.9" fill="#FFD600"/>
-    </svg>
-  </div>
-  <div class="hero-ball hero-ball-2">
-    <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="18" cy="18" r="17" fill="#000000"/>
-      <circle cx="18" cy="18" r="16.9" fill="#FFD600"/>
-      <ellipse cx="18" cy="18" rx="10" ry="17" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="9.9" ry="16.9" fill="#004bb5"/>
-      <ellipse cx="18" cy="18" rx="16.7" ry="14.1" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="16.6" ry="14" fill="#004bb5"/>
-      <ellipse cx="18" cy="18" rx="16.7" ry="5" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="16.6" ry="4.9" fill="#FFD600"/>
-    </svg>
-  </div>
-  <div class="hero-ball hero-ball-3">
-    <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="18" cy="18" r="17" fill="#000000"/>
-      <circle cx="18" cy="18" r="16.9" fill="#FFD600"/>
-      <ellipse cx="18" cy="18" rx="10" ry="17" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="9.9" ry="16.9" fill="#004bb5"/>
-      <ellipse cx="18" cy="18" rx="16.7" ry="14.1" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="16.6" ry="14" fill="#004bb5"/>
-      <ellipse cx="18" cy="18" rx="16.7" ry="5" fill="#000000"/>
-      <ellipse cx="18" cy="18" rx="16.6" ry="4.9" fill="#FFD600"/>
-    </svg>
-  </div>
+  <div class="hero-photo"></div>
 
   <div class="hero-bg-text">KPI</div>
 
@@ -430,9 +380,22 @@
 <section id="mitmachen">
   <div class="hero-bg-text">KPI</div>
 
-  <!-- Mini boats — SVG injected by makeBoatSVG() in the script below -->
+  <!-- Animated boat — SVG injected by makeBoatSVG() in the script below -->
   <div class="cta-boats">
-    <div class="cta-boat-wrap"></div>
+    <div class="cta-boat cta-boat-1 boat-1"></div>
+  </div><!-- /cta-boats -->
+
+  <div class="cta-ball">
+    <svg viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="18" cy="18" r="17" fill="#000000"/>
+      <circle cx="18" cy="18" r="16.9" fill="#FFD600"/>
+      <ellipse cx="18" cy="18" rx="10" ry="17" fill="#000000"/>
+      <ellipse cx="18" cy="18" rx="9.9" ry="16.9" fill="#004bb5"/>
+      <ellipse cx="18" cy="18" rx="16.7" ry="14.1" fill="#000000"/>
+      <ellipse cx="18" cy="18" rx="16.6" ry="14" fill="#004bb5"/>
+      <ellipse cx="18" cy="18" rx="16.7" ry="5" fill="#000000"/>
+      <ellipse cx="18" cy="18" rx="16.6" ry="4.9" fill="#FFD600"/>
+    </svg>
   </div>
 
   <div class="cta-content">
@@ -478,9 +441,9 @@
 </footer>
 
 
-<script src="js/boats.js?v=2"></script>
-<script src="js/scrolly.js?v=2"></script>
-<script src="js/main.js?v=2"></script>
+<script src="js/boats.js?v=4"></script>
+<script src="js/scrolly.js?v=4"></script>
+<script src="js/main.js?v=4"></script>
 
 </body>
 </html>
