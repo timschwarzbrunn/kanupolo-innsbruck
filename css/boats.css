@@ -97,41 +97,11 @@
 }
 
 /* ── ANNOTATED BOAT (sport section diagram) ─────────── */
-.boat-showcase {
-  display: flex; align-items: center; justify-content: center;
-  position: relative;
-}
 .boat-label-wrap {
   position: relative; display: inline-block;
 }
 .boat-label-wrap svg { max-width: 100%; filter: drop-shadow(0 12px 30px rgba(0,0,0,.2)); }
-
-.annotation {
-  position: absolute; font-size: .72rem; letter-spacing: 1px;
-  text-transform: uppercase; color: var(--red-dark); font-family: 'Oswald', sans-serif;
-  white-space: nowrap;
-}
-.annotation::before {
-  content: ''; display: block; width: 30px; height: 1px;
-  background: var(--red); margin-bottom: 3px;
-}
-.ann-bumper-f { top: 32%; right: -30%; }
-.ann-bumper-r { top: 32%; left: -28%; }
-.ann-bumper-r::before { margin-left: auto; }
-.ann-paddle   { bottom: -18%; left: 50%; transform: translateX(-50%); text-align: center; }
-.ann-paddle::before { margin: 0 auto 3px; }
-
-/* ── ANNOTATED BOAT (sport section diagram) ─────────── */
 .boat-label-wrap .paddle-anim { animation: none; }
-
-.ann-g { transition: opacity .4s; }
-.ann-g.ann-dim  { opacity: .15; }
-.ann-g.ann-active > text { fill: white; }
-.ann-g.ann-active > line { stroke: rgba(255,255,255,.85); }
-.ann-g.ann-puffer.ann-active > text { fill: #ef233c; }
-.ann-g.ann-puffer.ann-active > line { stroke: #ef233c; }
-.ann-g.ann-ball.ann-active > text   { fill: #FFD600; }
-.ann-g.ann-ball.ann-active > line   { stroke: rgba(255,255,255,.8); }
 
 /* ── CTA BOATS (mitmachen section) ─────────────────── */
 .cta-boats {
@@ -142,7 +112,6 @@
   position: absolute; bottom: 10px;
   animation: ctaBoatSail 14s linear infinite;
 }
-.cta-boat-wrap:nth-child(2) { animation-duration: 18s; animation-delay: 5s; }
 @keyframes ctaBoatSail {
   0%   { left: -10%; opacity: 0; }
   5%   { opacity: .5; }

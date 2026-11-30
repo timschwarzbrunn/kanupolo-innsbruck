@@ -1,0 +1,4 @@
+.DS_Store
+
+# Full-resolution photo originals — only the resized copies in assets/web/ are published
+assets/*.jpg

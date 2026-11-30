@@ -4,7 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kanupolo Innsbruck – KPI</title>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <meta name="description" content="Kanupolo Innsbruck (KPI) - dein Verein für Kanupolo in Innsbruck.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_AT">
+  <meta property="og:site_name" content="Kanupolo Innsbruck">
+  <meta property="og:title" content="Kanupolo Innsbruck – KPI">
+  <meta property="og:description" content="Kanupolo Innsbruck (KPI) - dein Verein für Kanupolo in Innsbruck.">
+  <meta property="og:url" content="https://kanupolo-innsbruck.at/">
+  <meta property="og:image" content="https://kanupolo-innsbruck.at/assets/web/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/boats.css">
   <link rel="stylesheet" href="css/sections.css">
@@ -16,15 +30,15 @@
 ══════════════════════════════════════════════════ -->
 <nav id="main-nav">
   <a href="#hero" class="nav-logo">K<span>P</span>I</a>
-  <ul class="nav-links">
+  <ul class="nav-links" id="nav-links">
     <li><a href="#sport">Der Sport</a></li>
     <li><a href="#training">Training</a></li>
     <li><a href="#vorstand">Vorstand</a></li>
     <li><a href="#mitmachen">Mitmachen</a></li>
   </ul>
-  <div class="nav-burger" id="nav-burger" aria-label="Menü">
+  <button type="button" class="nav-burger" id="nav-burger" aria-label="Menü" aria-expanded="false" aria-controls="nav-links">
     <span></span><span></span><span></span>
-  </div>
+  </button>
 </nav>
 
 
@@ -235,24 +249,26 @@
       </div>
 
       <div class="sport-step" data-vis="field" data-field="1">
+        <div class="step-num">03</div>
         <h3 class="step-title">Das Spielfeld</h3>
         <p class="step-body">
-          Im Sommer spielen wir auf dem Baggersee und im Winter im Hallenbad. Das Spielfeld ist 35×23 Meter groß und an beiden kurzen Seiten hängt jeweils ein 1x1.5m großes Tor zwei Meter über der Wasseroberfläche, welches mit dem Paddel verteidigt wird.
+          Im Sommer spielen wir auf dem Baggersee Roßau und im Winter im Hallenbad. Das Spielfeld ist 35×23 Meter groß und an beiden kurzen Seiten hängt jeweils ein 1×1,5 m großes Tor zwei Meter über der Wasseroberfläche, welches mit dem Paddel verteidigt wird.
         </p>
       </div>
 
       <div class="sport-step" data-vis="field" data-field="2">
-        <div class="step-num">05</div>
+        <div class="step-num">04</div>
         <h3 class="step-title">Spielablauf</h3>
         <p class="step-body">
-          Jedes Team stellt <span style="color:#fff">fünf Spieler:innen</span> aufs Wasser. Eine Partie besteht aus zwei zehnminütigen Halbzeiten. Körperkontakt ist erlaubt – wer den Ball hat, darf sogar geschubst werden.
+          Jedes Team stellt fünf Spielerinnen und Spieler aufs Wasser. Eine Partie besteht aus zwei zehnminütigen Halbzeiten. Körperkontakt ist erlaubt – wer den Ball hat, darf sogar geschubst werden.
         </p>
       </div>
 
       <div class="sport-step" data-vis="field" data-field="4">
+        <div class="step-num">05</div>
         <h3 class="step-title">Spielziel</h3>
         <p class="step-body">
-          Das Ziel des Spiels ist möglichst viele Tore zu werfen und das eigene Tor zu verteidigen. Dafür ist sowohl Individual-Können als auch Teamtaktik gefragt.<br><br>Wenn du mehr über den Sport erfahren möchtest und Teil des Teams werden möchtest, schreib uns oder komm zu unseren Trainingszeiten vorbei!
+          Das Ziel des Spiels ist, möglichst viele Tore zu werfen und das eigene Tor zu verteidigen. Dafür ist sowohl Individual-Können als auch Teamtaktik gefragt.<br><br>Wenn du mehr über den Sport erfahren möchtest und Teil des Teams werden möchtest, schreib uns oder komm zu unseren Trainingszeiten vorbei!
         </p>
       </div>
 
@@ -265,14 +281,14 @@
      TRAINING
 ══════════════════════════════════════════════════ -->
 <section id="training">
-  <div class="section-wrap" style="padding: 0 2rem;">
+  <div class="section-wrap">
     <div class="training-layout">
 
       <div class="reveal">
         <span class="section-label">Aktuelle Trainingszeiten</span>
         <h2 class="section-title">Wann & Wo trainieren wir?</h2>
         <div class="section-divider"></div>
-        <p class="section-intro">Im Sommer trainieren wir auf dem Baggersee Rossau. Im Winter wechseln wir in die Schwimmhalle des Landessportzentrums Tirol und trainieren zusätzlich Wurftechnik und Kraft in der Sporthalle der Pädagogischen Hochschule.</p>
+        <p class="section-intro">Im Sommer trainieren wir auf dem Baggersee Roßau. Im Winter wechseln wir in das Hallenbad des Landessportzentrums Tirol und trainieren zusätzlich Wurftechnik und Kraft in der Sporthalle der Pädagogischen Hochschule.</p>
       </div>
 
       <div class="schedule-list">
@@ -324,12 +340,12 @@
      VORSTAND
 ══════════════════════════════════════════════════ -->
 <section id="vorstand">
-  <div class="section-wrap" style="padding: 0 2rem;">
+  <div class="section-wrap">
     <div class="reveal">
       <span class="section-label">Der Verein</span>
       <h2 class="section-title">Unser Vorstand</h2>
       <div class="section-divider"></div>
-      <p style="color:#666; font-size:1.05rem; max-width:560px; line-height:1.7;">
+      <p class="section-intro">
         Der Vorstand des KPI sorgt dafür, dass alles reibungslos läuft – von der Hallenorganisation bis zur Wettkampfplanung.
       </p>
     </div>
@@ -339,121 +355,28 @@
       <!-- Card 1 -->
       <div class="vorstand-card reveal delay-1">
         <div class="v-avatar">
-          <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="av1" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#e5383b"/>
-                <stop offset="100%" stop-color="#a4161a"/>
-              </linearGradient>
-            </defs>
-            <circle cx="55" cy="55" r="55" fill="url(#av1)"/>
-            <circle cx="55" cy="42" r="18" fill="rgba(255,255,255,.25)"/>
-            <path d="M 10 110 Q 10 75 55 75 Q 100 75 100 110 Z" fill="rgba(255,255,255,.18)"/>
-            <text x="55" y="50" text-anchor="middle" fill="white" font-size="20" font-family="Oswald,Arial,sans-serif" font-weight="700">MM</text>
-          </svg>
+          <img src="assets/web/raphael_gstadtner.jpg" alt="Raphael Gstadtner" width="170" height="170" loading="lazy">
         </div>
-        <div class="v-role">Obmann / Obfrau</div>
-        <div class="v-name">Max Mustermann</div>
+        <div class="v-role">Obmann</div>
+        <div class="v-name">Raphael Gstadtner</div>
       </div>
 
       <!-- Card 2 -->
       <div class="vorstand-card reveal delay-2">
         <div class="v-avatar">
-          <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="av2" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#2476b1"/>
-                <stop offset="100%" stop-color="#003a70"/>
-              </linearGradient>
-            </defs>
-            <circle cx="55" cy="55" r="55" fill="url(#av2)"/>
-            <circle cx="55" cy="42" r="18" fill="rgba(255,255,255,.25)"/>
-            <path d="M 10 110 Q 10 75 55 75 Q 100 75 100 110 Z" fill="rgba(255,255,255,.18)"/>
-            <text x="55" y="50" text-anchor="middle" fill="white" font-size="20" font-family="Oswald,Arial,sans-serif" font-weight="700">MM</text>
-          </svg>
+          <img src="assets/web/andreas_brunner.jpg" alt="Andreas Brunner" width="170" height="170" loading="lazy">
         </div>
-        <div class="v-role">Stellvertretender Obmann / Obfrau</div>
-        <div class="v-name">Maria Musterfrau</div>
+        <div class="v-role">Stellvertretender Obmann</div>
+        <div class="v-name">Andreas Brunner</div>
       </div>
 
       <!-- Card 3 -->
       <div class="vorstand-card reveal delay-3">
         <div class="v-avatar">
-          <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="av3" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#2d82bd"/>
-                <stop offset="100%" stop-color="#0f558f"/>
-              </linearGradient>
-            </defs>
-            <circle cx="55" cy="55" r="55" fill="url(#av3)"/>
-            <circle cx="55" cy="42" r="18" fill="rgba(255,255,255,.25)"/>
-            <path d="M 10 110 Q 10 75 55 75 Q 100 75 100 110 Z" fill="rgba(255,255,255,.18)"/>
-            <text x="55" y="50" text-anchor="middle" fill="white" font-size="20" font-family="Oswald,Arial,sans-serif" font-weight="700">MM</text>
-          </svg>
+          <img src="assets/web/valentin_stern.jpg" alt="Valentin Stern" width="170" height="170" loading="lazy">
         </div>
         <div class="v-role">Kassier</div>
-        <div class="v-name">Max Mustermann</div>
-      </div>
-
-      <!-- Card 4 -->
-      <div class="vorstand-card reveal delay-4">
-        <div class="v-avatar">
-          <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="av4" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#1965a0"/>
-                <stop offset="100%" stop-color="#003a70"/>
-              </linearGradient>
-            </defs>
-            <circle cx="55" cy="55" r="55" fill="url(#av4)"/>
-            <circle cx="55" cy="42" r="18" fill="rgba(255,255,255,.25)"/>
-            <path d="M 10 110 Q 10 75 55 75 Q 100 75 100 110 Z" fill="rgba(255,255,255,.18)"/>
-            <text x="55" y="50" text-anchor="middle" fill="white" font-size="20" font-family="Oswald,Arial,sans-serif" font-weight="700">MM</text>
-          </svg>
-        </div>
-        <div class="v-role">...</div>
-        <div class="v-name">Maria Musterfrau</div>
-      </div>
-
-      <!-- Card 5 -->
-      <div class="vorstand-card reveal delay-5">
-        <div class="v-avatar">
-          <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="av5" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#ef2b2b"/>
-                <stop offset="100%" stop-color="#aa0000"/>
-              </linearGradient>
-            </defs>
-            <circle cx="55" cy="55" r="55" fill="url(#av5)"/>
-            <circle cx="55" cy="42" r="18" fill="rgba(255,255,255,.25)"/>
-            <path d="M 10 110 Q 10 75 55 75 Q 100 75 100 110 Z" fill="rgba(255,255,255,.18)"/>
-            <text x="55" y="50" text-anchor="middle" fill="white" font-size="20" font-family="Oswald,Arial,sans-serif" font-weight="700">MM</text>
-          </svg>
-        </div>
-        <div class="v-role">...</div>
-        <div class="v-name">Max Mustermann</div>
-      </div>
-
-      <!-- Card 6 -->
-      <div class="vorstand-card reveal delay-6">
-        <div class="v-avatar">
-          <svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="av6" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#4893c6"/>
-                <stop offset="100%" stop-color="#1965a0"/>
-              </linearGradient>
-            </defs>
-            <circle cx="55" cy="55" r="55" fill="url(#av6)"/>
-            <circle cx="55" cy="42" r="18" fill="rgba(255,255,255,.25)"/>
-            <path d="M 10 110 Q 10 75 55 75 Q 100 75 100 110 Z" fill="rgba(255,255,255,.18)"/>
-            <text x="55" y="50" text-anchor="middle" fill="white" font-size="20" font-family="Oswald,Arial,sans-serif" font-weight="700">MM</text>
-          </svg>
-        </div>
-        <div class="v-role">...</div>
-        <div class="v-name">Maria Musterfrau</div>
+        <div class="v-name">Valentin Stern</div>
       </div>
 
     </div>
@@ -473,17 +396,17 @@
     <div class="cta-boat-wrap"></div>
   </div>
 
-  <div style="position:relative; z-index:2;">
-    <span class="section-label" style="color:rgba(255,255,255,.6);">Jetzt einsteigen</span>
-    <h2 class="reveal" style="color:white; font-size:clamp(2rem,5vw,3.5rem);">Werde Teil des Teams!</h2>
+  <div class="cta-content">
+    <span class="section-label">Jetzt einsteigen</span>
+    <h2 class="reveal">Werde Teil des Teams!</h2>
     <p class="reveal delay-1">
-      Egal ob Anfänger oder erfahrene Paddlerin – beim KPI sind alle willkommen. Komm einfach zu einem unserer Trainings, Ausrüstung stellen wir für den Einstieg bereit.
+      Egal ob Anfänger oder erfahrene Paddlerin – beim KPI sind alle willkommen. Schreib uns und komm dann zu einem unserer Trainings, Ausrüstung stellen wir für den Einstieg bereit.
     </p>
-    <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; position:relative;">
-      <a href="mailto:info@kpi-kanupolo.at" class="cta-btn reveal delay-2">
+    <div class="cta-actions">
+      <a href="mailto:kanupolo.innsbruck@gmail.com" class="cta-btn reveal delay-2">
         Kontakt aufnehmen
       </a>
-      <a href="#training" class="cta-btn reveal delay-3" style="background:transparent; color:white;">
+      <a href="#training" class="cta-btn cta-btn--ghost reveal delay-3">
         Trainingszeiten ansehen
       </a>
     </div>
@@ -501,15 +424,16 @@
     <a href="#sport">Der Sport</a>
     <a href="#training">Training</a>
     <a href="#vorstand">Vorstand</a>
-    <a href="mailto:info@kpi-kanupolo.at">info@kpi-kanupolo.at</a>
+    <a href="mailto:kanupolo.innsbruck@gmail.com">kanupolo.innsbruck@gmail.com</a>
   </div>
   <div class="footer-sep"></div>
   <p>
-    Kanupolo Innsbruck (KPI) - 6020 Innsbruck<br>
-    Mitglied des <a href="#">Österreichischen Kanu-Verbandes (OKV)</a>
+    Kanupolo Innsbruck (KPI) - 6020 Innsbruck
   </p>
-  <p style="margin-top:.8rem; font-size:.75rem; opacity:.4;">
-    © 2026 Kanupolo Innsbruck · Alle Angaben ohne Gewähr
+  <p class="footer-legal">
+    © 2026 Kanupolo Innsbruck · Alle Angaben ohne Gewähr ·
+    <a href="impressum.html">Impressum</a> ·
+    <a href="datenschutz.html">Datenschutz</a>
   </p>
 </footer>
 
