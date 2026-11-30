@@ -55,12 +55,13 @@ nav.scrolled {
   content: ''; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(24,39,42,.55) 0%, rgba(24,39,42,.45) 50%, rgba(24,39,42,.7) 100%);
 }
-@media (max-width: 1000px) {
-  .story-img-1 { background-image: url('../assets/web/hero-background-small.jpg'); }
-  .story-img-2 { background-image: url('../assets/web/scrolly-2-small.jpg'); }
-  .story-img-3 { background-image: url('../assets/web/scrolly-3-small.jpg'); }
-  .story-img-4 { background-image: url('../assets/web/scrolly-4-small.jpg'); }
-  .story-img-5 { background-image: url('../assets/web/scrolly-5-small.jpg'); }
+/* portrait 3:4 crops (1200×1600) so phones aren't upscaling a landscape image */
+@media (max-width: 1000px) and (orientation: portrait) {
+  .story-img-1 { background-image: url('../assets/web/hero-background-mobile.jpg'); }
+  .story-img-2 { background-image: url('../assets/web/scrolly-2-mobile.jpg'); }
+  .story-img-3 { background-image: url('../assets/web/scrolly-3-mobile.jpg'); background-position: left center; }
+  .story-img-4 { background-image: url('../assets/web/scrolly-4-mobile.jpg'); }
+  .story-img-5 { background-image: url('../assets/web/scrolly-5-mobile.jpg'); }
 }
 
 /* ── HERO ───────────────────────────────────────────── */
