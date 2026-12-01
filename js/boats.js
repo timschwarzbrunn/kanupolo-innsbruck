@@ -36,7 +36,7 @@ function makeBoatSVG(uid, opts) {
     <ellipse cx="160" cy="-14" rx="11" ry="23" fill="${paddleColor}"/>
     <ellipse cx="160" cy="126" rx="11" ry="23" fill="${paddleColor}"/>
   </g>
-  <circle  cx="160" cy="55" r="20"           fill="#f5f3f4"/>
+  <circle  cx="160" cy="55" r="20"           fill="#45494d"/>
   <ellipse cx="156" cy="51" rx="5"   ry="4"  fill="rgba(255,255,255,0.45)"/>
   ${extra}
 </svg>`;
