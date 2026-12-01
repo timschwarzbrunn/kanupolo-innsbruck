@@ -10,6 +10,7 @@ const navLinks = document.querySelector('.nav-links');
 function setMenuOpen(open) {
   navLinks.classList.toggle('open', open);
   burger.setAttribute('aria-expanded', open);
+  burger.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü');
 }
 burger.addEventListener('click', () => {
   setMenuOpen(!navLinks.classList.contains('open'));
