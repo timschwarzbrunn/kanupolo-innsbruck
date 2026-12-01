@@ -7,10 +7,13 @@ window.addEventListener('scroll', () => {
 /* ── BURGER MENU ────────────────────────────────── */
 const burger   = document.getElementById('nav-burger');
 const navLinks = document.querySelector('.nav-links');
+// labels come from the markup so each language version sets its own
+const burgerLabel      = burger.getAttribute('aria-label');
+const burgerLabelClose = burger.dataset.labelClose;
 function setMenuOpen(open) {
   navLinks.classList.toggle('open', open);
   burger.setAttribute('aria-expanded', open);
-  burger.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü');
+  burger.setAttribute('aria-label', open ? burgerLabelClose : burgerLabel);
 }
 burger.addEventListener('click', () => {
   setMenuOpen(!navLinks.classList.contains('open'));

@@ -23,6 +23,23 @@ nav.scrolled {
   transition: color .2s;
 }
 .nav-links a:hover { color: var(--accent); }
+/* Language switch: both languages always shown, the other one dimmed */
+.nav-lang {
+  display: flex; align-items: center; gap: 1rem;
+  padding-left: 2rem; border-left: 1px solid rgba(255,255,255,.3);
+}
+.nav-links .nav-lang-item {
+  display: inline-flex; align-items: center; gap: .5rem;
+  color: rgba(255,255,255,.8); font-weight: 600;
+  font-size: .85rem; letter-spacing: 2px; text-transform: uppercase;
+}
+a.nav-lang-item { opacity: .4; transition: opacity .2s, color .2s; }
+a.nav-lang-item:hover { opacity: 1; }
+.nav-lang-item[aria-current] { color: white; cursor: default; }
+.nav-flag {
+  height: .8rem; width: auto; display: block;
+  border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,.25);
+}
 .nav-burger {
   display: none; flex-direction: column; gap: 5px; cursor: pointer;
   background: none; border: 0; padding: 6px;
@@ -280,6 +297,7 @@ footer p.footer-legal { margin-top: .8rem; font-size: .75rem; color: rgba(255,25
     background: rgba(43,45,66,.96);
     padding: 1.5rem 2rem; gap: 1.2rem;
   }
+  .nav-links.open .nav-lang { padding-left: 0; border-left: 0; }
   .nav-burger { display: flex; }
 
   .training-layout { grid-template-columns: 1fr; gap: 2.5rem; }
