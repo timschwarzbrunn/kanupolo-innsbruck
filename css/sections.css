@@ -1,7 +1,7 @@
 /* ── NAV ────────────────────────────────────────────── */
 nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-  padding: 1.1rem 2rem;
+  padding: .4rem 1rem;
   display: flex; justify-content: space-between; align-items: center;
   transition: background .35s, backdrop-filter .35s, box-shadow .35s;
 }
@@ -10,12 +10,8 @@ nav.scrolled {
   backdrop-filter: blur(12px);
   box-shadow: 0 2px 20px rgba(0,0,0,.4);
 }
-.nav-logo {
-  font-family: 'Oswald', sans-serif;
-  font-size: 1.9rem; font-weight: 700;
-  color: white; text-decoration: none; letter-spacing: 3px;
-}
-.nav-logo span { color: white; }
+.nav-logo { display: block; line-height: 0; }
+.nav-logo img { height: 60px; width: auto; }
 .nav-links { display: flex; gap: 2rem; list-style: none; }
 .nav-links a {
   color: rgba(255,255,255,.8); text-decoration: none;
@@ -246,6 +242,10 @@ a.nav-lang-item:hover { opacity: 1; }
 #mitmachen .hero-bg-text { color: rgba(255,255,255,.06); font-size: clamp(5rem, 18vw, 16rem); }
 #mitmachen .section-label { color: white; }
 .cta-content { position: relative; z-index: 2; }
+.cta-logo {
+  display: block; margin: 0 auto 2rem;
+  width: clamp(160px, 22vw, 250px); height: auto;
+}
 #mitmachen h2 { color: white; position: relative; font-size: clamp(2rem,5vw,3.5rem); }
 #mitmachen p {
   color: white; font-size: 1.15rem;
@@ -272,11 +272,6 @@ footer {
   background: var(--dark); color: rgba(255,255,255,.5);
   padding: 3.5rem 2rem; text-align: center;
 }
-.footer-logo {
-  font-family: 'Oswald', sans-serif; font-size: 2rem;
-  font-weight: 700; color: white; letter-spacing: 5px; margin-bottom: .8rem;
-}
-.footer-logo span { color: white; }
 footer p { font-size: .85rem; line-height: 1.8; }
 footer a { color: rgba(255,255,255,.6); text-decoration: none; }
 footer a:hover { color: var(--accent); }
@@ -308,6 +303,7 @@ footer p.footer-legal { margin-top: .8rem; font-size: .75rem; color: rgba(255,25
 
 @media (max-width: 600px) {
   #hero .hero-title { font-size: 2.8rem; }
+  .cta-logo  { width: 200px; }
   .vorstand-grid { grid-template-columns: 1fr; }
   #training      { padding: 4rem 1.25rem; }
 }
