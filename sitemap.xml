@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kanupolo-innsbruck.at/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://kanupolo-innsbruck.at/</loc><image:image><image:loc>https://kanupolo-innsbruck.at/assets/web/hero-background.jpg</image:loc></image:image></url>
   <url><loc>https://kanupolo-innsbruck.at/impressum.html</loc></url>
   <url><loc>https://kanupolo-innsbruck.at/datenschutz.html</loc></url>
-  <url><loc>https://kanupolo-innsbruck.at/en/</loc></url>
+  <url><loc>https://kanupolo-innsbruck.at/en/</loc><image:image><image:loc>https://kanupolo-innsbruck.at/assets/web/hero-background.jpg</image:loc></image:image></url>
   <url><loc>https://kanupolo-innsbruck.at/en/legal-notice.html</loc></url>
   <url><loc>https://kanupolo-innsbruck.at/en/privacy.html</loc></url>
 </urlset>
